@@ -6,7 +6,7 @@
 - MSSV: 2A202603746.
 - Lớp: L3 · Track 2.
 - Repo bài nộp: [K5-L3L4-Track2-DAY19-NguyenVanHieu-2A202603746-Lakehouse-AI-Data](https://github.com/lunaHieu/K5-L3L4-Track2-DAY19-NguyenVanHieu-2A202603746-Lakehouse-AI-Data).
-- Commit được nộp: Chưa commit phiên bản nộp bài.
+- Commit code và bằng chứng: [023a616](https://github.com/lunaHieu/K5-L3L4-Track2-DAY19-NguyenVanHieu-2A202603746-Lakehouse-AI-Data/commit/023a616).
 - Môi trường thực tế: Windows, Python 3.11.9, NumPy 2.0.2, pytest 8.4.2; sử dụng môi trường ảo `.venv`.
 
 ## 2. Tóm tắt cách làm
